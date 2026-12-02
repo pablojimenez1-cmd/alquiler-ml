@@ -1,0 +1,36 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Configuración de IDEs
+.vscode/
+.idea/
+
+# Ficheros temporales
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Modelos entrenados
+models/*
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# Datos (pesados o con licencia: no se versionan)
+data/raw/*
+data/processed/*
+
+# Mantener las carpetas vacías en el repositorio
+!models/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
